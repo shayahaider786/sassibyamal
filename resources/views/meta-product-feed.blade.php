@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
     <channel>
-        <title>Batool Pret - Product Feed</title>
+        <title>Sassi by Amal - Product Feed</title>
         <link>https://batoolpret.pk</link>
-        <description>Batool Pret Product Catalog for Meta Commerce Manager</description>
+        <description>Sassi by Amal Product Catalog for Meta Commerce Manager</description>
         @foreach($products as $product)
         <item>
             <g:id>{{ $product->id }}</g:id>

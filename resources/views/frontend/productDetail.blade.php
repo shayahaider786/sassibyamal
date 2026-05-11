@@ -6,9 +6,9 @@
 @endphp
 
 @push('meta')
-    <title>{{ $product->meta_title ?? $product->name }} - Batool Pret</title>
+    <title>{{ $product->meta_title ?? $product->name }} - Sassi by Amal</title>
     <meta name="description"
-        content="{{ $product->meta_description ?? ($product->short_description ?? 'Discover ' . $product->name . ' at Batool Pret. Premium quality fashion and lifestyle products.') }}">
+        content="{{ $product->meta_description ?? ($product->short_description ?? 'Discover ' . $product->name . ' at Sassi by Amal. Premium quality fashion and lifestyle products.') }}">
     @if ($product->meta_keywords)
         <meta name="keywords" content="{{ $product->meta_keywords }}">
     @endif

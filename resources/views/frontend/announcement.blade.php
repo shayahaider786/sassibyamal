@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A New Beginning - Batool Pret</title>
+    <title>A New Beginning - Sassi by Amal</title>
     <style>
         * {
             margin: 0;
@@ -314,7 +314,7 @@
 <body>
     <div class="container">
         <div class="logo">
-            <img src="{{ asset('frontend/images/icons/batoollogo.png') }}" alt="Batool Pret">
+            <img src="{{ asset('frontend/images/icons/sassiLogo.png') }}" alt="Sassi by Amal">
         </div>
 
         <div class="content">

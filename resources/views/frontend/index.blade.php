@@ -265,12 +265,12 @@
                 <!-- Casual Banner -->
                 <a href="{{ url('/shop?categories[0]=4') }}" class="banner-link">
                     <div class="banner-item">
-                        <img src="{{ asset('frontend/images/banner3.webp') }}" alt="Batool Pret Casual Collection"
+                        <img src="{{ asset('frontend/images/banner3.webp') }}" alt="Sassi by Amal Casual Collection"
                             class="banner-image">
                         <div class="banner-content">
                             <h2 class="banner-title">Casuals</h2>
                             <p class="banner-description">
-                                Batool Pret brings modern casual wear for women—comfortable, stylish, and perfect for everyday
+                                Sassi by Amal brings modern casual wear for women—comfortable, stylish, and perfect for everyday
                                 fashion.
                             </p>
                         </div>
@@ -280,12 +280,12 @@
                 <!-- Formal Banner -->
                 <a href="{{ url('/shop?categories[0]=3') }}" class="banner-link">
                     <div class="banner-item marginLeft">
-                        <img src="{{ asset('frontend/images/banner2.jpg') }}" alt="Batool Pret Formal Collection"
+                        <img src="{{ asset('frontend/images/banner2.jpg') }}" alt="Sassi by Amal Formal Collection"
                             class="banner-image">
                         <div class="banner-content">
                             <h2 class="banner-title">Luxury Pret</h2>
                             <p class="banner-description">
-                                Batool Pret luxury pret wear blends timeless elegance with modern design, perfect for festive
+                                Sassi by Amal luxury pret wear blends timeless elegance with modern design, perfect for festive
                                 events
                                 and special occasions.
                             </p>

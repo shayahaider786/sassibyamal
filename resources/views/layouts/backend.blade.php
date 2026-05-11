@@ -6,7 +6,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 
-    <title>Batool Pret</title>
+    <title>Sassi by Amal</title>
     <!-- plugins:css -->
     <link rel="stylesheet" href="{{ asset('backend/assets/vendors/mdi/css/materialdesignicons.min.css') }}">
     <link rel="stylesheet" href="{{ asset('backend/assets/vendors/flag-icon-css/css/flag-icon.min.css') }}">
@@ -29,7 +29,7 @@
             <div class="text-center navbar-brand-wrapper d-flex align-items-center justify-content-center">
                 <!-- <a class="navbar-brand brand-logo" href="{{ route('admin.dashboard') }}"><img
                         src="../../../backend/assets/images/logo.svg" alt="logo" /></a> -->
-                <a class="navbar-brand brand-logo text-white" href="{{ route('admin.dashboard') }}"><h1>Batool Pret</h1></a>
+                <a class="navbar-brand brand-logo text-white" href="{{ route('admin.dashboard') }}"><h1>Sassi by Amal</h1></a>
                 <!-- <a class="navbar-brand brand-logo-mini" href="{{ route('admin.dashboard') }}"><img
                         src="../../../backend/assets/images/logo-mini.svg" alt="logo" /></a> -->
                 <a class="navbar-brand brand-logo-mini text-white" href="{{ route('admin.dashboard') }}"><h1>ZS</h1></a>

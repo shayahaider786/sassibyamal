@@ -2,17 +2,17 @@
 <html lang="en">
 
 <head>
-    <title>Batool Pret - The Pure One</title>
+    <title>Sassi by Amal</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description"
-        content="Batool Pret - The Pure One. Discover our premium collection of elegant fashion and lifestyle products.">
-    <meta name="keywords" content="Batool Pret, fashion, clothing, grace in every thread, premium fashion, lifestyle">
-    <meta name="author" content="Batool Pret">
-    <meta property="og:site_name" content="Batool Pret">
-    <meta property="og:title" content="Batool Pret - The Pure One">
+        content="Sassi by Amal. Discover our premium collection of elegant fashion and lifestyle products.">
+    <meta name="keywords" content="Sassi by Amal, fashion, clothing, grace in every thread, premium fashion, lifestyle">
+    <meta name="author" content="Sassi by Amal">
+    <meta property="og:site_name" content="Sassi by Amal">
+    <meta property="og:title" content="Sassi by Amal  ">
     <meta property="og:description"
-        content="Batool Pret - The Pure One. Discover our premium collection of elegant fashion and lifestyle products.">
+        content="Sassi by Amal  . Discover our premium collection of elegant fashion and lifestyle products.">
     <!--===============================================================================================-->
     @stack('meta')
     @stack('canonical')
@@ -122,7 +122,7 @@
 
                     <!-- Logo desktop -->
                     <a href="{{ route('index') }}" class="logo">
-                        <img src="../../frontend/images/icons/batoollogo.png" alt="IMG-LOGO">
+                        <img src="../../frontend/images/icons/sassiLogo.png" alt="sassibyamal">
                     </a>
 
                     <!-- Menu desktop -->
@@ -273,8 +273,8 @@
         <div class="wrap-header-mobile">
             <!-- Logo moblie -->
             <div class="logo-mobile">
-                <a href="{{ route('index') }}"><img src="../../frontend/images/icons/batoollogo.png"
-                        alt="IMG-LOGO"></a>
+                <a href="{{ route('index') }}"><img src="../../frontend/images/icons/sassiLogo.png"
+                        alt="sassibyamal"></a>
             </div>
 
             <!-- Icon header -->
@@ -543,7 +543,7 @@
 
 
             <p class="stext-107 cl6 txt-center">
-                Copyright &copy; {{ date('Y') }} Batool Pret - The Pure One. All rights reserved.
+                Copyright &copy; {{ date('Y') }} Sassi by Amal  . All rights reserved.
             </p>
         </div>
         </div>
